@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VendorOps Portal - Vendor Directory</title>
+  <link rel="stylesheet" href="/public/css/styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <%- include('partials/nav') %>
+    <main class="content">
+      <h1>Vendor Directory</h1>
+      <p class="muted">Managed by <%= user %></p>
+      <div class="panel">
+        <table>
+          <thead>
+            <tr><th>ID</th><th>Name</th><th>Owner</th><th>Category</th><th>Status</th><th>Risk</th><th>Action</th></tr>
+          </thead>
+          <tbody>
+            <% vendors.forEach(function(vendor){ %>
+              <tr>
+                <td><%= vendor.id %></td>
+                <td><%= vendor.name %></td>
+                <td><%= vendor.owner %></td>
+                <td><%= vendor.category %></td>
+                <td><span class="badge"><%= vendor.status %></span></td>
+                <td><%= vendor.risk %></td>
+                <td><a class="link-btn" href="/vendors/<%= vendor.id %>">Open</a></td>
+              </tr>
+            <% }) %>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

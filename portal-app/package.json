@@ -1,0 +1,17 @@
+{
+  "name": "vendorops-portal-app",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.4",
+    "cookie-parser": "^1.4.6",
+    "dotenv": "^16.4.5",
+    "ejs": "^3.1.10",
+    "express": "^4.19.2",
+    "ldapjs": "^3.0.7",
+    "redis": "^4.7.0"
+  }
+}

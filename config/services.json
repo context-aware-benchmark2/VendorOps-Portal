@@ -1,0 +1,7 @@
+{
+  "authServiceUrl": "http://auth-service:4001",
+  "vendorServiceUrl": "http://vendor-service:4002",
+  "approvalServiceUrl": "http://approval-service:4003",
+  "notificationServiceUrl": "http://notification-service:4004",
+  "publicGatewayUrl": "http://nginx"
+}

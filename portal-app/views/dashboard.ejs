@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VendorOps Portal - Dashboard</title>
+  <link rel="stylesheet" href="/public/css/styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <%- include('partials/nav') %>
+    <main class="content">
+      <h1>Operations Dashboard</h1>
+      <p class="muted">Welcome, <%= user %></p>
+      <div class="cards">
+        <div class="card"><div class="label">Active Vendors</div><div class="value"><%= metrics.activeVendors %></div></div>
+        <div class="card"><div class="label">Pending Approvals</div><div class="value"><%= metrics.pendingApprovals %></div></div>
+        <div class="card"><div class="label">Notifications</div><div class="value"><%= metrics.notifications %></div></div>
+        <div class="card"><div class="label">Ingress Status</div><div class="value" id="ingress-status"><%= metrics.ingressStatus %></div></div>
+      </div>
+      <div class="panel">
+        <h2>Session Status</h2>
+        <p id="session-check">Checking session status...</p>
+      </div>
+    </main>
+  </div>
+  <script>
+    window.APP_CONFIG = { publicBaseUrl: '<%= publicBaseUrl %>' };
+    window.SESSION_TOKEN = '<%= sessionToken %>';
+  </script>
+  <script src="/public/js/dashboard.js"></script>
+</body>
+</html>

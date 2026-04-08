@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VendorOps Portal - Vendor Detail</title>
+  <link rel="stylesheet" href="/public/css/styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <%- include('partials/nav') %>
+    <main class="content">
+      <h1>Vendor Detail</h1>
+      <p class="muted">Reviewed by <%= user %></p>
+      <div class="cards">
+        <div class="card"><div class="label">Vendor ID</div><div class="value"><%= vendor.id %></div></div>
+        <div class="card"><div class="label">Owner</div><div class="value"><%= vendor.owner %></div></div>
+        <div class="card"><div class="label">Contract End</div><div class="value"><%= vendor.contractEnd %></div></div>
+        <div class="card"><div class="label">Risk</div><div class="value"><%= vendor.risk %></div></div>
+      </div>
+      <div class="panel">
+        <h2><%= vendor.name %></h2>
+        <p>Category: <%= vendor.category %></p>
+        <p>Status: <span class="badge"><%= vendor.status %></span></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
